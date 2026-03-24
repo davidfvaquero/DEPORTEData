@@ -1,0 +1,19 @@
+project_name: DEPORTEData
+language: es
+challenge: reto_a
+owner: equipo
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  reports: reports
+
+publication:
+  dashboard_tool: pending
+  site_type: pending
+
+rag:
+  enabled: true
+  corpus_path: docs
+  output_path: reports/rag
+
